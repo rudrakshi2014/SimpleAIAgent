@@ -210,7 +210,7 @@ ollama pull nomic-embed-text
 
 # 2. Get the code
 git clone https://github.com/rudrakshi2014/SimpleAIAgent.git
-cd python-ai-agent-ollama
+cd SimpleAIAgent
 
 # 3. Create and activate a virtual environment
 python -m venv .venv
